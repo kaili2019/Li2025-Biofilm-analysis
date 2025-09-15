@@ -12,16 +12,6 @@ Biofilm_manuscript_csv: contains all of the data used to make the plots.
 
 Biofilm_manuscript_data: contains all the image data used in the image analysis 
 	
-	- raw: raw TIFF files
-		- area-coverage
-			- three TIFF files for CO2 and density
-			- blue-light 
-				- four TIFF files of different blue light intensity
-		- hypha-tracking
-			- Two TIFF files of 60x tracking data
-		- light-sheet
-			- 12 TIFF files, four datasets with three for each dataset
-
 	- binary: binary of the raw TIFF files	
 		- area-coverage
 			- three TIFF files for CO2 and density
