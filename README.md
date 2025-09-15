@@ -1,6 +1,6 @@
 # Li2025-Biofilm-analysis
 
-This repository contains data, code and material for the preprint titled "Multiscale Analysis of Candida albicans Biofilms"
+This repository contains data and material for the preprint titled "Multiscale Analysis of Candida albicans Biofilms"
 
 Link to BioRxiv: TBA.
 
