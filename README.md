@@ -23,6 +23,7 @@ Biofilm_manuscript_data: contains all the image data used in the image analysis
 			- 12 TIFF files, four datasets with three for each dataset
 
 Biofilm-supp-videos: videos and animation of all the relevant figures in the manuscript. 
+
 	- Fig 2
 	- Fig 3
 	- Fig 7
