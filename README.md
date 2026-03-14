@@ -1,8 +1,8 @@
 # Li2025-Biofilm-analysis
 
-This repository contains data and material for the preprint titled "Multiscale Analysis of Candida albicans Biofilms"
+This repository contains data and material for the paper "A quantitative framework for multiscale analysis of Candida albicans biofilm development." 
 
-Link to BioRxiv: TBA.
+DOI: https://doi.org/10.1016/j.bioflm.2026.100356
 
 Biofilm_manuscript_csv: contains all of the data used to make the plots.
 
@@ -24,7 +24,6 @@ Biofilm_manuscript_data: contains all the image data used in the image analysis
 
 Biofilm-supp-videos: videos and animation of all the relevant figures in the manuscript. 
 
-	- Fig 2
 	- Fig 3
 	- Fig 7
 	- Fig 10
